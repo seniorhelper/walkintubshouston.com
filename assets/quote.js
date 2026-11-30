@@ -51,7 +51,7 @@
         name: name.value.trim(), phone: phone.value.trim(), zip: zip.value.trim(), email: email.value.trim(),
         project: form.elements['project'].value, timeline: form.elements['timeline'].value,
         installation: form.elements['install'].value, notes: form.elements['notes'].value.trim(),
-        page: location.pathname, form_location: form.dataset.where,
+        page: location.pathname, form_location: form.dataset.where, promo: (form.elements['promo'] ? form.elements['promo'].value : ''),
         _subject: 'Aging Safely Baths lead — walkintubshouston.com', _template: 'table', _captcha: 'false'
       };
       btn.disabled = true; btn.textContent = 'Sending...';

@@ -726,7 +726,7 @@ dialog.qd .qcard{border:0;box-shadow:none;position:relative}
     <div class="qcard" id="quote">
       <h2>Get your installation quote</h2>
       <p class="qsub">Tell us a little about your bathroom. A walk-in tub specialist will call you back.</p>
-      <form class="qf" data-where="hero" novalidate>
+      <form class="qf" data-where="hero" novalidate><input type="hidden" name="promo" value="Cyber Week 2026 (+$500 full install, code SENIOR)">
         <div class="row">
           <div class="fld"><label for="hero-name">Full name <span class="req" aria-hidden="true">*</span></label><input id="hero-name" name="name" type="text" autocomplete="name" required></div>
           <div class="fld"><label for="hero-phone">Phone <span class="req" aria-hidden="true">*</span></label><input id="hero-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
@@ -750,6 +750,26 @@ dialog.qd .qcard{border:0;box-shadow:none;position:relative}
     </div>
   </div>
 </section>
+
+<section id="cyber-week-offer" data-expires="2026-12-06" aria-labelledby="cw-h">
+<style>
+#cyber-week-offer{padding:22px 16px;background:#fff}
+#cyber-week-offer .cw-in{max-width:1100px;margin:0 auto;background:#fff4cf;border:2px solid #0b7a4b;border-radius:14px;padding:20px 22px;display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:space-between;color:#12304a}
+#cyber-week-offer .cw-txt{flex:1 1 420px;min-width:0}
+#cyber-week-offer .cw-k{margin:0 0 4px;font-size:15px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#12304a}
+#cyber-week-offer h2{margin:0 0 6px;font-size:clamp(22px,3vw,28px);line-height:1.2;color:#12304a}
+#cyber-week-offer p.cw-p{margin:0;font-size:18px;line-height:1.55;color:#12304a;max-width:68ch}
+#cyber-week-offer .cw-act{display:flex;flex-wrap:wrap;gap:10px}
+#cyber-week-offer .cw-act a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:2px solid #075f39}
+#cyber-week-offer .cw-call{background:#075f39;color:#ffffff}
+#cyber-week-offer .cw-q{background:#fff;color:#075f39}
+#cyber-week-offer .cw-act a:focus-visible{outline:3px solid #12304a;outline-offset:3px}
+@media (max-width:600px){#cyber-week-offer .cw-act,#cyber-week-offer .cw-act a{width:100%}}
+</style>
+<div class="cw-in"><div class="cw-txt"><p class="cw-k">Ends Sunday, December 6</p><h2 id="cw-h">Houston Cyber Week: $500 more off</h2><p class="cw-p">The extra $500 applies to full installations booked Monday, November 30 through Sunday, December 6, 2026. It adds to the $2,000 you save with code SENIOR on an installed walk-in tub or roll-in shower. Veterans get $250 more off.</p></div>
+<div class="cw-act"><a class="cw-call" href="tel:+18887792284">Call 1-888-779-2284</a><a class="cw-q" href="#quote">Get my Houston quote</a></div></div>
+</section>
+
 
 <section class="trust" aria-label="Why homeowners call us">
   <div class="wrap">
@@ -1086,7 +1106,7 @@ dialog.qd .qcard{border:0;box-shadow:none;position:relative}
     <button class="qd-x" type="button" aria-label="Close quote form" data-close-quote>&times;</button>
     <h2 id="qd-title">Get your installation quote</h2>
     <p class="qsub">We handle it all. Or call <a href="tel:+18887792284">1-888-779-2284 (BATH)</a>.</p>
-    <form class="qf" data-where="modal" novalidate>
+    <form class="qf" data-where="modal" novalidate><input type="hidden" name="promo" value="Cyber Week 2026 (+$500 full install, code SENIOR)">
         <div class="row">
           <div class="fld"><label for="modal-name">Full name <span class="req" aria-hidden="true">*</span></label><input id="modal-name" name="name" type="text" autocomplete="name" required></div>
           <div class="fld"><label for="modal-phone">Phone <span class="req" aria-hidden="true">*</span></label><input id="modal-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
