@@ -1,0 +1,334 @@
+{
+ "character": {
+  "name": "Maggie",
+  "role": "Houston bath planning helper",
+  "greeting": "Hi, I'm Maggie. I help Houston families plan a walk-in tub or accessible shower, from slab drains to Harris County help. What would you like to know?",
+  "bubble": "Hi, I'm Maggie. Planning a Houston bath update?",
+  "colors": {
+   "skin": "#8d5a3b",
+   "hair": "#2b1d16",
+   "outfit": "#7a2e45",
+   "accent": "#f2c14e"
+  },
+  "hairStyle": "curly",
+  "accessory": "scarf",
+  "faceShape": "heart"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/contact/",
+ "quickReplies": [
+  "How do quotes work?",
+  "Do you install near me?",
+  "My house is on a slab",
+  "Help paying in Houston",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "How do quotes work?",
+  "Walk-in tub or shower?",
+  "Help paying in Houston",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "service-area",
+   "priority": 1,
+   "patterns": [
+    "do you install in houston",
+    "do you serve katy",
+    "do you install near me",
+    "houston service area",
+    "do you come to the woodlands",
+    "which houston suburbs"
+   ],
+   "answer": "Yes. We handle full installation across the Houston area, from Katy and Cypress to Kingwood, Pearland, League City and Conroe. See our <a href=\"/service-areas/\">Houston service areas</a>, or call {phone} with your ZIP code.",
+   "followups": [
+    "How do quotes work?",
+    "How long does install take?"
+   ]
+  },
+  {
+   "id": "slab",
+   "patterns": [
+    "my house is on a slab",
+    "slab foundation",
+    "concrete slab drain",
+    "do you have to cut the slab",
+    "slab"
+   ],
+   "answer": "Most Houston homes are on a slab. If the new tub or shower can use the old drain spot, the job stays simple. If the drain must move, the slab is cut and patched. Our <a href=\"/houston-slab-pier-and-beam-bathroom/\">Houston foundation guide</a> has a one-minute house check.",
+   "followups": [
+    "Post-tension slab?",
+    "Pier-and-beam house?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "post-tension",
+   "patterns": [
+    "post tension slab",
+    "post tensioned",
+    "cables in my slab",
+    "tendons in the slab",
+    "pt slab"
+   ],
+   "answer": "Many newer Texas slabs hold steel cables under high tension. Nobody should cut one without locating the cables first, commonly with ground-penetrating radar. A tub that uses the existing drain spot avoids cutting. More in our <a href=\"/houston-slab-pier-and-beam-bathroom/\">foundation guide</a>.",
+   "followups": [
+    "My house is on a slab",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "pier-beam",
+   "patterns": [
+    "pier and beam",
+    "crawl space",
+    "old house in the heights",
+    "floor is springy",
+    "raised floor"
+   ],
+   "answer": "Pier-and-beam homes make drain moves easier, but the joists under a filled tub need a strength check, and humid crawl spaces can hide old water damage. Your site visit covers both. See <a href=\"/houston-slab-pier-and-beam-bathroom/\">house types and installs</a>.",
+   "followups": [
+    "How do quotes work?",
+    "Second floor bathroom?"
+   ]
+  },
+  {
+   "id": "raised-home",
+   "patterns": [
+    "raised house",
+    "elevated home",
+    "house on stilts",
+    "lifted after flooding",
+    "stairs to front door"
+   ],
+   "answer": "Raised homes need a plan for the stairs: the boxed tub has to travel up them, and pipes under the floor need insulation. Ask about rails or a ramp for the bather too. Our <a href=\"/houston-flood-hurricane-bathroom-planning/\">flood and hurricane planning guide</a> covers more.",
+   "followups": [
+    "Flood zone?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "flood",
+   "patterns": [
+    "flood zone",
+    "harvey flooding",
+    "floodplain",
+    "hurricane prep bathroom",
+    "power outage tub"
+   ],
+   "answer": "Houston weather matters for bath choices: moisture-tolerant wall panels, a working exhaust fan, and knowing what still works without power (the door, seat and drain do; jets and heaters do not). See our <a href=\"/houston-flood-hurricane-bathroom-planning/\">flood, hurricane and humidity guide</a>.",
+   "followups": [
+    "Humidity and mold?",
+    "Freeze prep?"
+   ]
+  },
+  {
+   "id": "humidity",
+   "patterns": [
+    "humidity",
+    "mold",
+    "mildew in bathroom",
+    "musty bathroom",
+    "exhaust fan"
+   ],
+   "answer": "Gulf Coast humidity is hard on bathrooms. An old leaking surround can hide soft drywall, so a fair quote explains how hidden damage is handled. Plan on a working exhaust fan. More in our <a href=\"/houston-flood-hurricane-bathroom-planning/\">humidity planning guide</a>.",
+   "followups": [
+    "How do quotes work?",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "heat",
+   "patterns": [
+    "houston heat",
+    "hot weather bath",
+    "dizzy after a hot bath",
+    "summer heat",
+    "too hot in the bathroom"
+   ],
+   "answer": "In Houston summers, a warm soak plus a hot house can leave some people lightheaded when they stand. A seated tub helps you rest before standing, and a thermostatic mixing valve helps hold a steady temperature. Ask your doctor what water temperature is right for you.",
+   "followups": [
+    "Walk-in tub questions",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "freeze",
+   "patterns": [
+    "freeze",
+    "winter storm",
+    "frozen pipes",
+    "pipes froze",
+    "february freeze"
+   ],
+   "answer": "Houston freezes are rare but real. Protect exposed pipes, know where your shutoff is, and follow your water provider's dripping advice. Our <a href=\"/walk-in-tub-freeze-prep-houston/\">Houston freeze prep guide</a> has a checklist.",
+   "followups": [
+    "Raised home?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "hard-water",
+   "patterns": [
+    "hard water",
+    "water spots",
+    "scale buildup",
+    "houston water quality",
+    "limescale"
+   ],
+   "answer": "Houston water can be hard, and minerals can build up on door seals, jets and glass. Our <a href=\"/houston-hard-water-walk-in-tub/\">Houston hard water guide</a> lists hardness by water system and a simple upkeep routine.",
+   "followups": [
+    "Cleaning?",
+    "Hydrotherapy?"
+   ]
+  },
+  {
+   "id": "permit",
+   "patterns": [
+    "do i need a permit",
+    "houston permit",
+    "city of houston permit",
+    "who pulls the permit",
+    "harris county permit"
+   ],
+   "answer": "Inside Houston city limits, plumbing work is permitted and inspected, and the licensed plumber usually pulls it. Outside the city, your city or the county handles it. Our <a href=\"/houston-walk-in-tub-permit/\">Houston permit guide</a> explains who pulls what.",
+   "followups": [
+    "How long does install take?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "harris-aaa",
+   "patterns": [
+    "area agency on aging",
+    "harris county aging",
+    "help for seniors in houston",
+    "senior services houston",
+    "caregiver support houston"
+   ],
+   "answer": "The Harris County Area Agency on Aging, run by the Houston Health Department, is at 832-393-4301. Outside Harris County, H-GAC's Area Agency on Aging is at 1-800-437-7396. Our <a href=\"/houston-senior-resources/\">Houston senior resources page</a> lists more.",
+   "followups": [
+    "Home repair help?",
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "home-repair",
+   "patterns": [
+    "home repair program",
+    "city of houston home repair",
+    "free home repair seniors",
+    "repair grant houston",
+    "home repair help"
+   ],
+   "answer": "City and county repair programs open and close. Our <a href=\"/houston-home-repair-help/\">Houston home repair help page</a> tracks what was open when we last checked, and who to call first.",
+   "followups": [
+    "Area agency on aging",
+    "Help paying in Houston"
+   ]
+  },
+  {
+   "id": "paying-site",
+   "patterns": [
+    "help paying in houston",
+    "help paying",
+    "star plus",
+    "texas medicaid home modification",
+    "ways to pay for it"
+   ],
+   "answer": "Options can include VA HISA for veterans, Texas Medicaid STAR+PLUS minor home modifications, repair programs and the IRS medical expense rules. See our <a href=\"/paying-for-a-walk-in-tub-houston/\">Houston funding guide</a>. Get approval before work starts.",
+   "followups": [
+    "Does Medicare help?",
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "va-houston",
+   "patterns": [
+    "debakey va",
+    "houston va",
+    "veteran in houston",
+    "va hisa houston"
+   ],
+   "answer": "Houston veterans start with Prosthetics at the Michael E. DeBakey VA Medical Center. The <a href=\"https://www.prosthetics.va.gov/psas/HISA2.asp\" target=\"_blank\" rel=\"noopener\">VA HISA grant</a> has a lifetime limit of $6,800 for service-connected conditions or $2,000 for others, approved before work begins.",
+   "followups": [
+    "Help paying in Houston",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "cost-houston",
+   "patterns": [
+    "how much in houston",
+    "houston walk in tub cost",
+    "cost in houston",
+    "what does it cost houston"
+   ],
+   "answer": "Installed pricing depends on the bathroom and the model, so every home gets a free written quote. Our <a href=\"/walk-in-tub-cost-houston/\">Houston cost guide</a> explains what moves a quote, like drain changes on a slab or new circuits.",
+   "followups": [
+    "How do quotes work?",
+    "Help paying in Houston"
+   ]
+  },
+  {
+   "id": "garden-tub",
+   "patterns": [
+    "garden tub",
+    "big corner tub",
+    "deck tub",
+    "master bath tub",
+    "primary bath tub"
+   ],
+   "answer": "Many Houston suburban primary baths have a deck-mounted garden tub that gets hard to climb into. Removing the deck often frees room for a roomy roll-in shower. See <a href=\"/walk-in-shower-installation-houston/\">walk-in shower installation in Houston</a>.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Send photos?"
+   ]
+  },
+  {
+   "id": "caregiver-houston",
+   "patterns": [
+    "helping my mom in houston",
+    "caregiver guide",
+    "my dad lives in houston",
+    "parent in houston",
+    "bathing a parent"
+   ],
+   "answer": "Start with what feels hard for them today, then small changes like grab bars and a shower chair, and talk with their doctor or an occupational therapist. Our <a href=\"/caregiver-guide-houston/\">Houston caregiver guide</a> walks through it.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Help paying in Houston"
+   ]
+  },
+  {
+   "id": "measure-houston",
+   "patterns": [
+    "how do i measure",
+    "measure my bathroom",
+    "will it fit my bathroom",
+    "alcove size",
+    "fit check"
+   ],
+   "answer": "Measure the tub alcove length and width, the bathroom doorway and the path from the front door. Our <a href=\"/measure-for-a-walk-in-tub/\">Houston fit check</a> shows each step. Photos help too.",
+   "followups": [
+    "Send photos?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "checklist",
+   "patterns": [
+    "safety checklist",
+    "bathroom checklist",
+    "what to fix first",
+    "small changes first"
+   ],
+   "answer": "Try our <a href=\"/senior-bathroom-safety-checklist/\">bathroom checklist for Houston homes</a>. Small steps like grab bars, a non-slip mat and better lighting are designed to help reduce fall risk while you plan.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Talk to a person"
+   ]
+  }
+ ]
+}
