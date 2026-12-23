@@ -373,3 +373,10 @@ dialog.qd .qcard{border:0;box-shadow:none;position:relative}
 .chart .src{font-size:.98rem;color:var(--muted);margin:6px 0 0}
 .tbl th[scope=row]{background:#fff;font-weight:800}
 @media (max-width:560px){.answer{font-size:1.1rem;padding:14px 16px}.chart{padding:12px 10px}}
+
+/* header: phone is in the top line, so the nav carries the seal */
+@media (max-width:700px){.topline .wrap>span:first-child{display:none}.topline .wrap{justify-content:center;padding-top:6px;padding-bottom:6px}.topline{font-size:14px}.topline .wrap>span{white-space:nowrap}}
+@media (min-width:1240px){.nav .ph{display:none}.bbb-d{display:inline-flex!important}.bbb-d img{width:138px}.bbb-row{display:none!important}.nav{gap:16px}}
+@media (max-width:900px){.mbar a,.mbar button{font-size:16px;padding:15px 4px}.mbar a{white-space:nowrap}}
+
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:1.4em 0}.choice>div{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff;display:flex;flex-direction:column;align-items:flex-start}.choice h3{margin:0 0 6px}.choice .btn{margin-top:auto}@media (max-width:700px){.choice{grid-template-columns:1fr}}
