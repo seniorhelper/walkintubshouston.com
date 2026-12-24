@@ -1,4 +1,4 @@
-/* Quote form + dialog. FormSubmit AJAX (one request), honeypot, time trap, engagement check. A lead counts as sent only when FormSubmit replies success: "true". */
+/* Quote form + dialog. our lead server (one request), honeypot, time trap, engagement check. A lead counts as sent only when our lead server replies success: "true". */
 (function(){
   var loadedAt = Date.now();
   var cfg = document.getElementById('qcfg');
@@ -56,7 +56,7 @@
       };
       btn.disabled = true; btn.textContent = 'Sending...';
       setStatus(status, '', '');
-      fetch('https://formsubmit.co/ajax/' + dest(), {
+      fetch('https://clients.eyetoad.com/lead/send.php', {
         method: 'POST', headers: {'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(data)
       }).then(function(r){
         return r.json().catch(function(){ return {}; }).then(function(j){ return {ok:r.ok, j:j}; });
